@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Sharp Edge | Premium Barbershop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="lang-bar">
+  <span data-lang="en" class="lang-btn active" onclick="setLang('en')">EN</span>
+  <span data-lang="es" class="lang-btn" onclick="setLang('es')">ES</span>
+  <span data-lang="fr" class="lang-btn" onclick="setLang('fr')">FR</span>
+  <span data-lang="pt" class="lang-btn" onclick="setLang('pt')">PT</span>
+</div>
+
+<nav id="navbar">
+  <a href="#" class="logo">THE SHARP<span>EDGE</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#services" data-i18n="nav.services">Services</a></li>
+    <li><a href="#barbers" data-i18n="nav.barbers">Our Barbers</a></li>
+    <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
+    <li><a href="#testimonials" data-i18n="nav.reviews">Reviews</a></li>
+    <li><a href="#booking" class="nav-cta" data-i18n="nav.book">Book a Cut</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span class="bar1"></span><span class="bar2"></span><span class="bar3"></span>
+  </div>
+  <div class="close-btn" id="closeBtn" onclick="toggleNav()">
+    <span></span><span></span>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-noise"></div>
+  <div class="hero-content">
+    <div class="hero-tag" data-i18n="hero.tag">EST. 2015 · PREMIUM BARBERSHOP</div>
+    <h1><span data-i18n="hero.title1">LOOK</span><br><em data-i18n="hero.title2">SHARP.</em><br><span data-i18n="hero.title3">FEEL</span> GOOD.</h1>
+    <p data-i18n="hero.sub">Precision cuts. Classic fades. Expert beard work. This is more than a haircut — it's a ritual.</p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn-primary" data-i18n="hero.cta1">Book a Cut</a>
+      <a href="#services" class="btn-outline" data-i18n="hero.cta2">View Services</a>
+    </div>
+    <div class="trust-strip">
+      <span data-i18n="trust1">✓ Walk-ins Welcome</span>
+      <span data-i18n="trust2">✓ Master Barbers</span>
+      <span data-i18n="trust3">✓ Online Booking</span>
+    </div>
+  </div>
+  <div class="hero-side">
+    <div class="hero-stat-block">
+      <div class="h-stat"><span class="h-stat-n" data-target="2000">0</span>+<div class="h-stat-l" data-i18n="stat1">Cuts Delivered</div></div>
+      <div class="h-stat"><span class="h-stat-n" data-target="10">0</span>+ yrs<div class="h-stat-l" data-i18n="stat2">In Business</div></div>
+      <div class="h-stat">4.9★<div class="h-stat-l" data-i18n="stat3">Google Rating</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="stripe-bar">
+  <span data-i18n="stripe1">PRECISION CUTS</span> · <span data-i18n="stripe2">CLASSIC FADES</span> · <span data-i18n="stripe3">HOT TOWEL SHAVES</span> · <span data-i18n="stripe4">BEARD STYLING</span> · <span data-i18n="stripe5">KIDS CUTS</span> · <span data-i18n="stripe6">HAIR TREATMENTS</span> ·
+</div>
+
+<section id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="label" data-i18n="services.label">THE MENU</span>
+      <h2 data-i18n="services.title">OUR SERVICES</h2>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card"><div class="svc-num">01</div><div class="svc-icon">✂️</div><h3 data-i18n="svc1.name">Classic Haircut</h3><p data-i18n="svc1.desc">Precision cut with clippers and scissors, styled to perfection. Includes shampoo & blow dry.</p><span class="svc-price">$35</span></div>
+      <div class="svc-card hot"><div class="svc-hot-badge" data-i18n="badge.hot">🔥 Hot Pick</div><div class="svc-num">02</div><div class="svc-icon">⚡</div><h3 data-i18n="svc2.name">Skin Fade</h3><p data-i18n="svc2.desc">Our signature tapered skin fade with crisp lines and a clean finish. The one everyone asks for.</p><span class="svc-price">$45</span></div>
+      <div class="svc-card"><div class="svc-num">03</div><div class="svc-icon">🪒</div><h3 data-i18n="svc3.name">Hot Towel Shave</h3><p data-i18n="svc3.desc">Traditional straight razor shave with hot towel, pre-shave oil, and aftershave balm. Pure luxury.</p><span class="svc-price">$40</span></div>
+      <div class="svc-card"><div class="svc-num">04</div><div class="svc-icon">🧔</div><h3 data-i18n="svc4.name">Beard Trim & Shape</h3><p data-i18n="svc4.desc">Expert beard sculpting, shaping, and styling to complement your face shape and style.</p><span class="svc-price">$25</span></div>
+      <div class="svc-card"><div class="svc-num">05</div><div class="svc-icon">👦</div><h3 data-i18n="svc5.name">Kids Cut (under 12)</h3><p data-i18n="svc5.desc">Patient and skilled barbers who make the experience fun and stress-free for younger clients.</p><span class="svc-price">$25</span></div>
+      <div class="svc-card"><div class="svc-num">06</div><div class="svc-icon">💈</div><h3 data-i18n="svc6.name">The Full Service</h3><p data-i18n="svc6.desc">Cut + beard trim + hot towel shave + styling. The complete gentleman's grooming experience.</p><span class="svc-price">$85</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="barbers" class="barbers-section">
+  <div class="container">
+    <div class="section-head"><span class="label" data-i18n="barbers.label">THE TEAM</span><h2 data-i18n="barbers.title">MEET YOUR BARBERS</h2></div>
+    <div class="barbers-grid">
+      <div class="barber-card"><div class="barber-avatar b1">✂️</div><h3>Marcus J.</h3><p class="barber-title" data-i18n="barber1.title">Master Barber · 12 yrs</p><p class="barber-spec" data-i18n="barber1.spec">Speciality: Skin fades, geometric designs</p></div>
+      <div class="barber-card featured"><div class="barber-avatar b2">💈</div><h3>Diego R.</h3><p class="barber-title" data-i18n="barber2.title">Senior Barber · 8 yrs</p><p class="barber-spec" data-i18n="barber2.spec">Speciality: Classic cuts, hot towel shaves</p></div>
+      <div class="barber-card"><div class="barber-avatar b3">🪒</div><h3>Kofi A.</h3><p class="barber-title" data-i18n="barber3.title">Barber · 5 yrs</p><p class="barber-spec" data-i18n="barber3.spec">Speciality: Textured hair, beard sculpting</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="gallery-section">
+  <div class="container">
+    <div class="section-head"><span class="label" data-i18n="gallery.label">THE WORK</span><h2 data-i18n="gallery.title">FRESH CUTS</h2></div>
+    <div class="gallery-grid">
+      <div class="g-item g1">✂️<br><small data-i18n="g1">Skin Fade</small></div>
+      <div class="g-item g2">💈<br><small data-i18n="g2">Classic Taper</small></div>
+      <div class="g-item g3">🧔<br><small data-i18n="g3">Beard Shape</small></div>
+      <div class="g-item g4">⚡<br><small data-i18n="g4">Bald Fade</small></div>
+      <div class="g-item g5">🪒<br><small data-i18n="g5">Straight Razor</small></div>
+      <div class="g-item g6">✨<br><small data-i18n="g6">Design Cut</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" class="testi-section">
+  <div class="container">
+    <div class="section-head"><span class="label" data-i18n="reviews.label">THE WORD</span><h2 data-i18n="reviews.title">WHAT THE GUYS SAY</h2></div>
+    <div class="testi-grid">
+      <div class="testi-card"><div class="stars">★★★★★</div><p data-i18n="review1">"Marcus does the cleanest fades in the city. I drive 45 minutes just to get cut here. Worth every mile."</p><div class="testi-author"><div class="avatar">JB</div><div><b>James B.</b><br><small data-i18n="r1role">Regular Client</small></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p data-i18n="review2">"Best barbershop experience I've ever had. The hot towel shave alone is worth coming in for. Feels incredible."</p><div class="testi-author"><div class="avatar">TW</div><div><b>Tyrell W.</b><br><small data-i18n="r2role">First-time Client</small></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p data-i18n="review3">"Bring my son here every month. They're so patient with kids and the cut always comes out perfect. 10/10."</p><div class="testi-author"><div class="avatar">ML</div><div><b>Michael L.</b><br><small data-i18n="r3role">Parent Client</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="booking" class="booking-section">
+  <div class="container">
+    <div class="booking-wrap">
+      <div class="booking-info">
+        <span class="label" data-i18n="booking.label">BOOK ONLINE</span>
+        <h2 data-i18n="booking.title">RESERVE YOUR CHAIR</h2>
+        <p data-i18n="booking.sub">Pick your barber, pick your time. No waiting, no hassle — just show up looking fresh.</p>
+        <ul class="perks">
+          <li>✓ <span data-i18n="perk1">Choose your barber</span></li>
+          <li>✓ <span data-i18n="perk2">Online booking, no phone calls</span></li>
+          <li>✓ <span data-i18n="perk3">SMS reminders sent automatically</span></li>
+          <li>✓ <span data-i18n="perk4">Walk-ins always welcome</span></li>
+        </ul>
+        <div class="contact-info">
+          <a href="tel:+15550002345">📞 (555) 000-2345</a>
+          <a href="mailto:cuts@sharpedge.com">✉️ cuts@sharpedge.com</a>
+          <span>📍 456 Main St, City</span>
+          <span data-i18n="hours">Tue–Sun: 9am – 8pm</span>
+        </div>
+      </div>
+      <form class="booking-form" action="https://formspree.io/f/yourcode" method="POST">
+        <h3 data-i18n="form.title">BOOK YOUR CUT</h3>
+        <div class="form-row">
+          <div class="form-group"><label data-i18n="form.fname">First Name</label><input type="text" name="first_name" placeholder="Marcus" required></div>
+          <div class="form-group"><label data-i18n="form.lname">Last Name</label><input type="text" name="last_name" placeholder="Jones" required></div>
+        </div>
+        <div class="form-group"><label data-i18n="form.phone">Phone</label><input type="tel" name="phone" placeholder="(555) 000-0000" required></div>
+        <div class="form-group"><label data-i18n="form.barber">Choose Barber</label>
+          <select name="barber"><option>Marcus J.</option><option>Diego R.</option><option>Kofi A.</option><option data-i18n="opt.any">Any Available</option></select>
+        </div>
+        <div class="form-group"><label data-i18n="form.service">Service</label>
+          <select name="service">
+            <option data-i18n="svc1.name">Classic Haircut</option>
+            <option data-i18n="svc2.name">Skin Fade</option>
+            <option data-i18n="svc3.name">Hot Towel Shave</option>
+            <option data-i18n="svc4.name">Beard Trim & Shape</option>
+            <option data-i18n="svc5.name">Kids Cut</option>
+            <option data-i18n="svc6.name">The Full Service</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label data-i18n="form.date">Date</label><input type="date" name="date" required></div>
+          <div class="form-group"><label data-i18n="form.time">Time</label>
+            <select name="time"><option>9:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option><option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option><option>7:00 PM</option></select>
+          </div>
+        </div>
+        <div class="form-group"><label data-i18n="form.notes">Notes</label><textarea name="notes" rows="2" placeholder="Any special requests..."></textarea></div>
+        <button type="submit" class="submit-btn" data-i18n="form.submit">BOOK MY CUT →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div><div class="logo" style="font-size:1.4rem;margin-bottom:1rem;">THE SHARP<span>EDGE</span></div><p data-i18n="footer.desc">Premium barbershop serving the community since 2015. Walk in or book online.</p></div>
+    <div><h4 data-i18n="footer.services">Services</h4><ul><li data-i18n="svc1.name">Classic Haircut</li><li data-i18n="svc2.name">Skin Fade</li><li data-i18n="svc3.name">Hot Towel Shave</li><li data-i18n="svc4.name">Beard Trim</li></ul></div>
+    <div><h4 data-i18n="footer.hours">Hours</h4><ul><li data-i18n="hours.ts">Tue–Sun: 9am–8pm</li><li data-i18n="hours.mon">Monday: Closed</li></ul></div>
+    <div><h4 data-i18n="footer.contact">Contact</h4><ul><li><a href="tel:+15550002345">📞 (555) 000-2345</a></li><li><a href="mailto:cuts@sharpedge.com">✉️ cuts@sharpedge.com</a></li><li>📍 456 Main St</li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2024 The Sharp Edge</span><span data-i18n="footer.rights">All rights reserved.</span></div>
+</footer>
+
+<a href="#booking" class="sticky-cta" data-i18n="nav.book">Book a Cut</a>
+<script src="script.js"></script>
+</body>
+</html>
